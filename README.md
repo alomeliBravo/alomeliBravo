@@ -1,101 +1,101 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=4B0082,1a1a2e&height=200&section=header&text=Angel%20Lomelí&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20México&descAlignY=58&descSize=22" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=4B0082,1a1a2e&height=200&section=header&text=Angel%20Lomel%C3%AD&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20M%C3%A9xico&descAlignY=58&descSize=22" width="100%" alt="Angel Lomelí, Backend Developer, México"/>
 </p>
 
-<h3 align="center">Building scalable backend systems with clean architecture & real-world impact</h3>
+<h3 align="center">Backend Developer | Java, Spring Boot & NestJS</h3>
 
 ---
 
 ### 🚀 About Me
-- 💻 **Junior Backend Developer** building REST APIs and scalable systems with **Java (Spring Boot)** and **Node.js / NestJS**.
-- 🧪 Strong focus on **testing**: JUnit, MockMVC, Mockito, Cucumber, Jest, Playwright.
-- 🗄️ Experienced with **SQL/NoSQL databases** → PostgreSQL, MySQL & MongoDB.
-- 📚 I apply **SOLID principles, Clean Code**, and **layered architecture** in all my projects.
-- 🔭 Currently working at **TechnoReady Foundation** as a Backend Intern.
+- 💻 **Java Backend Developer** at **Capgemini Engineering**, building backend solutions with **Java and Spring Boot**.
+- 🧩 I also do some full stack work, and build APIs with **Node.js (NestJS, Express)**.
+- 🏗️ I structure my projects in **layers** (controller, service, repository) with validation and centralized error handling.
+- 🧪 I write **integration tests** with **JUnit and MockMvc**.
 - 🌱 Currently expanding into **Redis, Docker & AWS** in production environments.
-- 🌐 Portfolio: **[alomelibravo.github.io/alomeli-portfolio](https://alomelibravo.github.io/alomeli-portfolio/)**
-- 📫 Contact: **alomelibravo@gmail.com**
+- 📫 Contact: **[alomelibravo@gmail.com](mailto:alomelibravo@gmail.com)**
 - ⚡ Fun fact: **I love bunnies 🐇**
 
 ---
 
-### 🏗️ Technical Projects
+### 💼 Experience
 
-#### 💳 Loan Portfolio Management System *(NestJS + PostgreSQL + Redis + Docker + AWS S3)*
-- Migrated a client's entire loan workflow from **paper, pencil & Excel** to a scalable, audited digital system
-- Full client portfolio management with traceability and auditability
-- **Redis** for caching · **AWS S3** for document storage · **Docker** for containerization
-- 🔒 Private repository — client request
+**Java Backend Developer** · Capgemini Engineering · *May 2026 – Present*
+- Backend development with Java and Spring Boot
 
----
+**Full Stack Developer** · Locmex · *Jan 2026 – Mar 2026*
+- Web application development, from backend to frontend
+- Maintenance and improvement of legacy systems
 
-#### 🛒 Orders API *(Java + Spring Boot + MockMVC)*
-- Complete CRUD for online store orders
-- Unit & integration tests using **JUnit + MockMVC**
-- SOLID architecture and exception handling with AOP
-- Production-like structure with higher technical depth
-
-🔗 **Repo:** https://github.com/alomeliBravo/techno_ready_challenge_6
+**Backend Intern** · TechnoReady Foundation · *Sep 2025 – Dec 2025*
+- REST APIs with Java (Spring Boot, Spark) and Node.js (Express, MongoDB)
+- Automated tests with JUnit, MockMvc and Cucumber
 
 ---
 
-#### 📡 Auctions API *(Java + Spark Framework + WebSockets)*
-- Real-time communication using **WebSockets**
-- CRUD for auctions with frontend built in **Mustache Templates**
-- Lightweight, fast, and well-structured
+### 🏗️ Projects
 
-🔗 **Repo:** https://github.com/alomeliBravo/techno_ready_challenge_5
+#### 💳 Loan Portfolio Management System
+`NestJS` `PostgreSQL` `Redis` `Docker` `AWS S3`
 
----
+- **Problem:** a client ran their entire loan workflow on paper, pencil and Excel.
+- **Solution:** a digital system to manage the full client portfolio, with traceability and auditability.
+- **My role:** main backend developer.
+- **Technical choices:** Redis for caching, AWS S3 for document storage and Docker for containerization.
 
-#### 🍽️ Restaurant API *(Node.js + Express.js + MongoDB)*
-- CRUD for restaurant and menu management
-- MongoDB data modeling
-- Designed to strengthen backend development with JavaScript
-
-🔗 **Repo:** https://github.com/alomeliBravo/techno_ready_challenge_4
+🔒 Private repository at the client's request
 
 ---
 
-### 🧰 Languages and Tools
-<p align="left">
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" title="Java"/></a>
-  <a href="https://spring.io/"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="40" title="Spring Boot"/></a>
-  <a href="https://nestjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="40" title="NestJS"/></a>
-  <a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40" title="Node.js"/></a>
-  <a href="https://expressjs.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40" title="Express.js"/></a>
-  <a href="https://www.postgresql.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" title="PostgreSQL"/></a>
-  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40" title="MongoDB"/></a>
-  <a href="https://redis.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" title="Redis"/></a>
-  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" title="Docker"/></a>
-  <a href="https://angular.io"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="40" title="Angular"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/></a>
-  <a href="https://jestjs.io"><img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" width="40" title="Jest"/></a>
-  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" title="Git"/></a>
-</p>
+#### 🛒 [Orders API](https://github.com/alomeliBravo/orders-api)
+`Java 17` `Spring Boot` `PostgreSQL` `H2` `JUnit` `MockMvc`
+
+- REST API to manage customers, items and orders, including the orders of each customer
+- Integration tests with MockMvc, running on a dedicated test profile
+- Consistent JSON error responses through a global exception handler
+- Separate profiles for development, testing and production
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alomeliBravo&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alomeliBravo&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+#### 📡 [Auctions API](https://github.com/alomeliBravo/auctions-api)
+`Java 17` `Spark Java` `WebSockets` `JDBI` `H2` `Mustache`
+
+- Collectibles auction platform where clients subscribe to an item and receive **price updates in real time**
+- Persistence with JDBI behind repository interfaces, without a full ORM
+- Server-rendered frontend with Mustache templates
+
+---
+
+#### 🍽️ [Restaurant API](https://github.com/alomeliBravo/restaurant-api)
+`Node.js` `Express` `MongoDB`
+
+- Restaurant directory API with CRUD, pagination and request validation
+- MongoDB indexes defined for common filters, text search and geospatial data
+- Scripts to generate, import and back up data
+
+---
+
+### 🧰 Tech Stack
+
+| Area | Technologies |
+|---|---|
+| **Backend** | ![Java](https://img.shields.io/badge/Java-B07219?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-A08A00?style=flat-square&logo=javascript&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-D82C20?style=flat-square&logo=redis&logoColor=white) |
+| **Testing** | ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![MockMvc](https://img.shields.io/badge/MockMvc-6DB33F?style=flat-square) ![Mockito](https://img.shields.io/badge/Mockito-4B8B3B?style=flat-square) ![Cucumber](https://img.shields.io/badge/Cucumber-23A455?style=flat-square&logo=cucumber&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-232F3E?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
 ---
 
 ### 🌐 Connect with Me
 <p align="left">
   <a href="https://www.linkedin.com/in/angel-daniel-lomelí-bravo-3a5648327">
-    <img src="https://img.shields.io/badge/LinkedIn-Angel%20Lomelí-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Angel%20Lomel%C3%AD-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Angel Lomelí"/>
   </a>
   &nbsp;
   <a href="https://alomelibravo.github.io/alomeli-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-alomelibravo.github.io-4B0082?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-alomelibravo.github.io-4B0082?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: alomelibravo.github.io"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=4B0082,1a1a2e&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=4B0082,1a1a2e&height=100&section=footer" width="100%" alt=""/>
 </p>
