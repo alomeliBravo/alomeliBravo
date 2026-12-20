@@ -8,10 +8,10 @@
 
 ### 🚀 About Me
 - 💻 **Java Backend Developer** at **Capgemini Engineering**, building backend solutions with **Java and Spring Boot**.
-- 🧩 I also do some full stack work, and build APIs with **Node.js (NestJS, Express)**.
-- 🏗️ I structure my projects in **layers** (controller, service, repository) with validation and centralized error handling.
+- 🧩 Background in **full stack development** and **Node.js (NestJS, Express)**.
+- 🏗️ I structure each project around the architecture the business and the solution require: **Layered, Clean, Hexagonal or Event-Driven**.
 - 🧪 I write **integration tests** with **JUnit and MockMvc**.
-- 🌱 Currently expanding into **Redis, Docker & AWS** in production environments.
+- 🌱 Currently learning about **distributed architectures (microservices)**, **DevOps (CI/CD)** and **AI-assisted development**.
 - 📫 Contact: **[alomelibravo@gmail.com](mailto:alomelibravo@gmail.com)**
 - ⚡ Fun fact: **I love bunnies 🐇**
 
